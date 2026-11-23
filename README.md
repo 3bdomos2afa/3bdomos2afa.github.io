@@ -4,7 +4,7 @@
 
 My personal portfolio website, at **https://3bdomos2afa.github.io**
 
-> The live site is a locally built snapshot published from `gh-pages`. Source changes on `main` need a fresh build and deployment; the custom deployment workflow is included for when account automation is available.
+> The live site is built and deployed from `main` by the GitHub Actions workflow in `.github/workflows/pages.yml` (GitHub Pages source: GitHub Actions). Pushes to `main` build and publish automatically; changes that only touch `README.md`, `LICENSE`, or `docs/**` do not trigger a deploy. The `gh-pages` branch remains as a fallback snapshot.
 
 ## Preview
 
