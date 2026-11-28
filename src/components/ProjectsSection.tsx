@@ -4,46 +4,40 @@ import { useRef, MouseEvent } from "react";
 
 const projects = [
   {
-    title: "Portfolio Website",
-    description: "A creative portfolio with glassmorphism, animations, and modern design. Built with React and Framer Motion.",
-    tags: ["React", "Framer Motion", "Tailwind"],
+    title: "SU Student (UnicodeSIS Mobile)",
+    description: "Student portal mobile app with 18 services, GPA tools, study-plan tracker, offline-first caching, Arabic and English, dark and light themes.",
+    tags: ["React Native", "Expo", "TypeScript"],
     color: "from-primary to-[hsl(250,80%,60%)]",
-    emoji: "🎨",
+    emoji: "📱",
+    code: "https://github.com/3bdomos2afa/SU-student",
+    demo: "https://su-student-ivory.vercel.app",
   },
   {
-    title: "E-Commerce App",
-    description: "Full-stack e-commerce with cart, checkout, and payment integration. Clean UI with responsive design.",
-    tags: ["React", "Node.js", "MongoDB"],
+    title: "Real Estate Website",
+    description: "Real estate listing website with property pages, clean responsive layout and a live demo.",
+    tags: ["HTML", "CSS", "JavaScript"],
     color: "from-[hsl(250,80%,60%)] to-[hsl(280,70%,50%)]",
-    emoji: "🛍️",
+    emoji: "🏠",
+    code: "https://github.com/3bdomos2afa/Real-Estate-Website",
+    demo: "https://real-estate-website-nu-seven.vercel.app",
   },
   {
-    title: "Task Manager",
-    description: "Productivity app with drag & drop, categories, and real-time sync across devices.",
-    tags: ["TypeScript", "Firebase", "Tailwind"],
+    title: "Code Hub",
+    description: "Interactive coding challenges and learning hub with a Supabase backend.",
+    tags: ["React", "TypeScript", "Supabase"],
     color: "from-primary to-[hsl(190,80%,50%)]",
-    emoji: "📋",
+    emoji: "💻",
+    code: "https://github.com/3bdomos2afa/Code-Hub-Learn-Code-Challenge-Hub",
+    demo: "",
   },
   {
-    title: "Chat Application",
-    description: "Real-time messaging app with rooms, typing indicators, and push notifications.",
-    tags: ["Socket.io", "React", "Express"],
+    title: "Full-Stack Course Tasks",
+    description: "Database tasks from my full-stack course: schema design and T-SQL queries on SQL Server.",
+    tags: ["SQL Server", "T-SQL"],
     color: "from-[hsl(190,80%,50%)] to-primary",
-    emoji: "💬",
-  },
-  {
-    title: "Weather Dashboard",
-    description: "Beautiful weather app with location-based forecasts and animated weather icons.",
-    tags: ["API", "React", "CSS"],
-    color: "from-[hsl(280,70%,50%)] to-primary",
-    emoji: "🌤️",
-  },
-  {
-    title: "Landing Page",
-    description: "Modern SaaS landing page with scroll-triggered animations and glass effects.",
-    tags: ["Next.js", "GSAP", "Tailwind"],
-    color: "from-primary to-[hsl(250,80%,60%)]",
-    emoji: "🚀",
+    emoji: "🗄️",
+    code: "https://github.com/3bdomos2afa/FullStack-Tasks",
+    demo: "",
   },
 ];
 
@@ -122,19 +116,25 @@ const ProjectCard = ({ project, index }: { project: typeof projects[0]; index: n
           {/* Bottom links */}
           <div className="flex gap-3 mt-5 pt-4 border-t border-border/50">
             <motion.a
-              href="#"
+              href={project.code}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-primary transition-colors"
               whileHover={{ x: 3 }}
             >
               <Github size={14} /> Code
             </motion.a>
-            <motion.a
-              href="#"
-              className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-primary transition-colors"
-              whileHover={{ x: 3 }}
-            >
-              <ExternalLink size={14} /> Demo
-            </motion.a>
+            {project.demo && (
+              <motion.a
+                href={project.demo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-primary transition-colors"
+                whileHover={{ x: 3 }}
+              >
+                <ExternalLink size={14} /> Demo
+              </motion.a>
+            )}
           </div>
         </div>
       </motion.div>
@@ -156,7 +156,7 @@ const ProjectsSection = () => {
           <span className="text-primary font-mono text-sm">{"// my work"}</span>
           <h2 className="text-4xl md:text-6xl font-bold mt-3 gradient-text section-heading">Projects</h2>
           <p className="text-muted-foreground mt-6 max-w-md mx-auto">
-            A collection of projects that showcase my passion for creative development.
+            Things I have built, from mobile apps to full-stack practice.
           </p>
         </motion.div>
 
@@ -171,3 +171,4 @@ const ProjectsSection = () => {
 };
 
 export default ProjectsSection;
+
