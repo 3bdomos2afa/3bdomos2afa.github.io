@@ -201,10 +201,12 @@ const HeroSection = () => {
           animate={{ opacity: 1 }}
           transition={{ delay: 1.3 }}
         >
-          {[Github, Linkedin].map((Icon, i) => (
+          {[Github].map((Icon, i) => (
             <motion.a
               key={i}
-              href="#"
+              href="https://github.com/3bdomos2afa"
+              target="_blank"
+              rel="noopener noreferrer"
               className="w-10 h-10 rounded-full glass-card flex items-center justify-center text-muted-foreground hover:text-primary transition-colors gradient-border"
               whileHover={{ scale: 1.15, y: -3 }}
               whileTap={{ scale: 0.9 }}
@@ -214,27 +216,10 @@ const HeroSection = () => {
           ))}
         </motion.div>
 
-        {/* Scroll indicator */}
-        <motion.div
-          className="absolute bottom-8 left-1/2 -translate-x-1/2"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1, y: [0, 8, 0] }}
-          transition={{ opacity: { delay: 2 }, y: { duration: 2, repeat: Infinity } }}
-        >
-          <div className="flex flex-col items-center gap-2">
-            <span className="text-xs text-muted-foreground font-mono">scroll</span>
-            <div className="w-5 h-8 rounded-full border border-muted-foreground/30 flex justify-center pt-1.5">
-              <motion.div
-                className="w-1 h-2 rounded-full bg-primary"
-                animate={{ y: [0, 8, 0] }}
-                transition={{ duration: 1.5, repeat: Infinity }}
-              />
-            </div>
-          </div>
-        </motion.div>
-      </div>
+              </div>
     </section>
   );
 };
 
 export default HeroSection;
+
