@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Phone, Mail, MapPin, Send, MessageCircle } from "lucide-react";
+import { Phone, Github, MapPin, Send, MessageCircle } from "lucide-react";
 import { useState } from "react";
 
 const contactInfo = [
@@ -11,16 +11,16 @@ const contactInfo = [
     gradient: "from-green-500 to-green-600",
   },
   {
-    icon: Mail,
-    label: "Email",
-    value: "Get in touch",
-    href: "mailto:contact@example.com",
+    icon: Github,
+    label: "GitHub",
+    value: "@3bdomos2afa",
+    href: "https://github.com/3bdomos2afa",
     gradient: "from-primary to-[hsl(250,80%,60%)]",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "Egypt 🇪🇬",
+    value: "10th of Ramadan City, Egypt 🇪🇬",
     href: "#",
     gradient: "from-[hsl(250,80%,60%)] to-[hsl(280,70%,50%)]",
   },
@@ -147,3 +147,4 @@ const ContactSection = () => {
 };
 
 export default ContactSection;
+
