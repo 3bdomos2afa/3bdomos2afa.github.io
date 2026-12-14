@@ -17,6 +17,19 @@ My personal portfolio website, at **https://3bdomos2afa.github.io**
 - Tailwind CSS + shadcn/ui
 - Deployed with GitHub Pages
 
+## What’s inside
+
+- A single scrolling page with an introduction, skills overview, project showcase and contact section.
+- Framer Motion for transitions and section animations, with visual effects kept in dedicated components.
+- GitHub Actions builds and deploys the Vite output to GitHub Pages.
+
+| Area | Where to look |
+| :--- | :--- |
+| Page composition and scrolling sections | [`src/pages/Index.tsx`](src/pages/Index.tsx) |
+| Reusable sections and visual effects | [`src/components/`](src/components) |
+| Deployment pipeline | [`pages.yml`](.github/workflows/pages.yml) |
+| Test configuration | [`vitest.config.ts`](vitest.config.ts) |
+
 ## Run locally
 
 ```bash
@@ -24,10 +37,11 @@ npm install
 npm run dev
 ```
 
-## Build check
+## Tests and production build
 
 ```bash
-npm ci --ignore-scripts
+npm ci
+npm test
 npm run build
 ```
 
