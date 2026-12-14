@@ -1,5 +1,7 @@
 # Abdelrahman Mostafa | Portfolio
 
+> [Illustrated case study](https://github.com/3bdomos2afa/3bdomos2afa/blob/main/work/portfolio.md): what the project does, implementation choices and links into the source.
+
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 My personal portfolio website, at **https://3bdomos2afa.github.io**
