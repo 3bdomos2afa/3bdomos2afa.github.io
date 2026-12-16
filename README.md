@@ -1,50 +1,33 @@
 # Abdelrahman Mostafa | Portfolio
 
-> [Illustrated case study](https://github.com/3bdomos2afa/3bdomos2afa/blob/main/work/portfolio.md): what the project does, implementation choices and links into the source.
+[Open the live site](https://3bdomos2afa.github.io/) · [Project case study](https://github.com/3bdomos2afa/3bdomos2afa/blob/main/work/portfolio.md)
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+## Published implementation
 
-My personal portfolio website, at **https://3bdomos2afa.github.io**
-
-> The live site is built and deployed from `main` by the GitHub Actions workflow in `.github/workflows/pages.yml` (GitHub Pages source: GitHub Actions). Pushes to `main` build and publish automatically; changes that only touch `README.md`, `LICENSE`, or `docs/**` do not trigger a deploy. The `gh-pages` branch remains as a fallback snapshot.
-
-## Preview
-
-![Local production build preview](docs/preview.svg)
-
-## Tech stack
-
-- React + TypeScript
-- Vite
-- Tailwind CSS + shadcn/ui
-- Deployed with GitHub Pages
-
-## What’s inside
-
-- A single scrolling page with an introduction, skills overview, project showcase and contact section.
-- Framer Motion for transitions and section animations, with visual effects kept in dedicated components.
-- GitHub Actions builds and deploys the Vite output to GitHub Pages.
+The live site uses HTML, inline CSS and vanilla JavaScript from [`index.html`](index.html). The page combines an introduction, skills, selected projects and contact details with a typed headline, scrolling effects and a canvas particle background.
 
 | Area | Where to look |
 | :--- | :--- |
-| Page composition and scrolling sections | [`src/pages/Index.tsx`](src/pages/Index.tsx) |
-| Reusable sections and visual effects | [`src/components/`](src/components) |
+| Published markup, styles and motion | [`index.html`](index.html) |
+| Build configuration | [`vite.config.ts`](vite.config.ts) |
 | Deployment pipeline | [`pages.yml`](.github/workflows/pages.yml) |
-| Test configuration | [`vitest.config.ts`](vitest.config.ts) |
+
+GitHub Actions builds the Vite output and publishes it to GitHub Pages. Documentation-only changes do not trigger that deployment.
+
+## Separate React implementation
+
+The repo also contains [React and TypeScript components](src/pages/Index.tsx) using Tailwind CSS, shadcn/ui and Framer Motion. The root HTML entry does not mount that implementation. [Vitest configuration](vitest.config.ts) is present, but the Pages workflow does not run tests.
 
 ## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
-## Tests and production build
+To check the production build:
 
 ```bash
-npm ci
-npm test
 npm run build
+npm run preview
 ```
-
-A GitHub Actions build workflow is included. The production build was checked locally with Node.js 22.
